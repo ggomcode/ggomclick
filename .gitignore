@@ -36,6 +36,7 @@ dist/
 *.egg-info/
 .eggs/
 pip-wheel-metadata/
+.exe
 
 # =============================================================================
 # Test / Coverage
